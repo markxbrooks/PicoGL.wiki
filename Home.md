@@ -10,7 +10,7 @@ PicoGL is a lightweight, Pythonic wrapper around Modern (and some Legacy) OpenGL
 
 ## 📚 Quick Links
 - [Getting Started](Getting-Started)
-- [API Reference](API-Reference)
+- [API Reference](https://markxbrooks.github.io/PicoGL/autoapi/index.html)
 - [Examples Gallery](Examples)
 - [Legacy Profile Notes](Legacy-Mode)
 - [FAQ](FAQ)
