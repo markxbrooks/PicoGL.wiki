@@ -2,7 +2,7 @@
 
 ```
 # Install from source
-git clone https://github.com/your-org/picogl.git
+git clone https://github.com/markxbrooks/picogl.git
 cd picogl
 pip install -e .
 ```
