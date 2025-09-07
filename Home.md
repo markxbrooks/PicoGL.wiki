@@ -76,7 +76,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-![Cube](../assets/cube.png)
+![Cube](https://raw.githubusercontent.com/markxbrooks/PicoGL/refs/heads/main/cube.png)
 
 ---
 
@@ -100,7 +100,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-![Texture](../assets/texture.PNG)
+![Texture](https://raw.githubusercontent.com/markxbrooks/PicoGL/refs/heads/main/texture.PNG)
 
 ---
 
@@ -125,7 +125,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-![Teapot](../assets/newell_teapot.PNG)
+![Teapot](https://raw.githubusercontent.com/markxbrooks/PicoGL/refs/heads/main/newell_teapot.PNG)
 
 ---
 
