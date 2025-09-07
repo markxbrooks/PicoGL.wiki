@@ -101,9 +101,9 @@ RenderWindow provides the display interface. It handles:
 
 ```python
 window = RenderWindow(
-width=800, # Window width
-height=600, # Window height
-title="My App", # Window title
-data=mesh_data # Mesh to display
+    width=800, # Window width
+    height=600, # Window height
+    title="My App", # Window title
+    data=mesh_data # Mesh to display
 )
 ```
