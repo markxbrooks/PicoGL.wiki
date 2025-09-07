@@ -51,7 +51,7 @@ A PyPI release is planned.
 ## 📖 Documentation
 Choose the format that fits your workflow:
 - **HTML (Online):** [https://markxbrooks.github.io/PicoGL/](https://markxbrooks.github.io/PicoGL/)
-- **PDF (Offline):** [picogl2.pdf](https://github.com/markxbrooks/PicoGL/blob/main/doc/_build/latex/picogl.pdf)
+- **PDF (Offline):** [picogl.pdf](https://github.com/markxbrooks/PicoGL/blob/main/doc/_build/latex/picogl.pdf)
 - **Local Source:** browse the `docs/` directory inside the repo
 
 ---
