@@ -97,9 +97,9 @@ class LegacyCubeRenderer:
 
 ---
 
-## ⚙️ Mixing Legacy and Modern
+## ⚙️ Migrating Legacy to Modern
 
-Legacy Mode meshes can coexist with shader-based pipelines in the same context. Use it for quick visualization, then graduate geometry to modern rendering as you add GLSL shaders.
+Legacy Mode meshes can be easily migrated to shader-based pipelines. Use it for testing and development (e.g. on a Mac), then graduate geometry to modern rendering as you add GLSL shaders.
 
 ```python
 # Pseudocode for mixed-mode rendering:
