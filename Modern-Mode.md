@@ -95,5 +95,5 @@ class ModernCubeRenderer(RendererBase):
 ## 📚 Next Steps
 
 * Explore the `examples/modern` folder for more complex demos.
-* Check out the [[Documentation](https://markxbrooks.github.io/PicoGL/)](https://markxbrooks.github.io/PicoGL/) for shader uniforms, texture binding, and advanced usage.
-* File issues or feature requests on [[GitHub](https://github.com/markxbrooks/PicoGL)](https://github.com/markxbrooks/PicoGL) to help shape PicoGL’s Modern API.
+* Check out the [Documentation](https://markxbrooks.github.io/PicoGL/) for shader uniforms, texture binding, and advanced usage.
+* File issues or feature requests on [GitHub](https://github.com/markxbrooks/PicoGL) to help shape PicoGL’s Modern API.
